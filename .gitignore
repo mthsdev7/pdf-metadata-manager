@@ -1,0 +1,33 @@
+# PDFs pessoais
+*.pdf
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos de texto pessoais
+contas_vip.txt
+db.txt
+lista.txt
+livesalva.txt
+
+# Outros scripts não relacionados ao projeto
+click.py
+ff.py
+hotmail.py
+jsonteste.py
+main.py
+matthy.java
+renner.py
+teste.py
+
+# Diretório de saída
+limpos/
+
+# Arquivos de ambiente
+.env
+*.env
+
+# VS Code
+.vscode/
